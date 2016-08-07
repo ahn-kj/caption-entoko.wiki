@@ -4,3 +4,5 @@
 번역포럼 사이트에는 다양한 요청들이 있음.
 
 * [번역포럼 자막요청 게시판 링크](http://www.bunyuc.com/bbs/board.php?bo_table=request&sca=%EC%9E%90%EB%A7%89%EC%9A%94%EC%B2%AD)
+
+* http://bunyuc.com/bbs/board.php?bo_table=request&wr_id=1044&sca=%EC%9E%90%EB%A7%89%EC%9A%94%EC%B2%AD
